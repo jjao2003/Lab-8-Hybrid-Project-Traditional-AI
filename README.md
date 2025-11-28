@@ -1,0 +1,1 @@
+This MATLAB code outlines a Hybrid Image Processing Pipeline that combines a Traditional Image Processing algorithm (K-Means Segmentation) with an AI/Deep Learning model (SqueezeNet Classification) to classify a target object within a complex scene.
